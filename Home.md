@@ -1,5 +1,9 @@
 Welcome to the jRxTx wiki!
 
+# JavaDoc
+
+Since jRxTx is an implementation of the original sun's javacomm api a large part of the JavaDoc can be taken from: http://docs.oracle.com/cd/E17802_01/products/products/javacomm/reference/api/index.html
+
 # Behavior of Serial Streams
 
 Behavior of TCP socket streams returned by Socket.getInputStream() and Socket.getOutputStream():
