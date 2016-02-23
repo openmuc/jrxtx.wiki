@@ -2,7 +2,8 @@ Welcome to the jRxTx wiki!
 =======
 
 Develop status:
-[![Develop](https://api.travis-ci.org/openmuc/jrxtx.svg?branch=develop)](https://travis-ci.org/openmuc/jrxtx)
+
+[![Build Status](https://travis-ci.org/openmuc/jrxtx.svg?branch=develop)](https://travis-ci.org/openmuc/jrxtx)
 
 # JavaDoc
 
