@@ -1,4 +1,8 @@
 Welcome to the jRxTx wiki!
+=======
+
+* Master: [![Master](https://api.travis-ci.org/openmuc/jrxtx.svg?branch=master)](https://github.com/openmuc/jrxtx/tree/master)
+* Develop: [![Develop](https://api.travis-ci.org/openmuc/jrxtx.svg?branch=develop)](https://github.com/openmuc/jrxtx/tree/develop)
 
 # JavaDoc
 
